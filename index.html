@@ -17,27 +17,34 @@
 </head>
 
 <body class="min-h-screen bg-white font-sans text-slate-900 dark:bg-slate-950 dark:text-slate-100">
-    <header>
-    <a href="#home">Taran Singh</a>
+    <header class="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-8 sm:flex-row sm:items-center sm:justify-between">
+      <a href="#home" class="text-2xl font-bold text-brand dark:text-brand-light">
+        Taran Singh
+      </a>
 
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
+      <nav aria-label="Main navigation">
+      <ul class="flex flex-wrap gap-6 font-medium text-brand dark:text-brand-light">
+        <li><a href="#work" class="hover:underline underline-offset-4">Work</a></li>
+        <li><a href="#about" class="hover:underline underline-offset-4">About</a></li>
+        <li><a href="#contact" class="hover:underline underline-offset-4">Contact</a></li>
       </ul>
     </nav>
-  </header>
+</header>
 
-  <main>
-    <section id="home">
-      <h1 class="text-4xl font-bold text-brand dark:text-brand-light">
+  <main class="mx-auto max-w-5xl px-6">
+    <section id="home" class="py-20 sm:py-32">
+      <h1 class="text-4xl font-bold leading-tight tracking-tight text-brand sm:text-6xl dark:text-brand-light">
         Hi, I'm Taran.
       </h1>
-      <p>I am a UX design student at Wilfrid Laurier University.</p>
-    </section>
-    <section id="work">
-  <h2>Selected work</h2>
+
+      <p class="mt-6 max-w-2xl text-xl leading-relaxed text-slate-600 dark:text-slate-300">
+          I am a UX design student at Wilfrid Laurier University,
+          interested in creating clear and useful digital experiences.
+      </p>
+
+      <a href="#work" class="mt-8 inline-block font-semibold text-brand underline-offset-4 hover:underline dark:text-brand-light">
+    View my work &rarr;
+  </a>
 </section>
 
 <section id="about">
