@@ -3,61 +3,177 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
   <title>Taran Singh | UX Portfolio</title>
 
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-      <style type="text/tailwindcss">
-        @theme {
-          --font-sans: Arial, Helvetica, sans-serif;
-          --color-brand: teal;
-          --color-brand-light: aquamarine;
-        }
-    </style>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: Arial, Helvetica, sans-serif;
+      --color-brand: teal;
+      --color-brand-light: aquamarine;
+    }
+  </style>
 </head>
 
 <body class="min-h-screen bg-white font-sans text-slate-900 dark:bg-slate-950 dark:text-slate-100">
-    <header class="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-8 sm:flex-row sm:items-center sm:justify-between">
-      <a href="#home" class="text-2xl font-bold text-brand dark:text-brand-light">
-        Taran Singh
-      </a>
 
-      <nav aria-label="Main navigation">
+  <a
+    href="#main-content"
+    class="sr-only focus:not-sr-only focus:absolute focus:left-6 focus:top-4 focus:z-50 focus:bg-white focus:p-4 focus:text-slate-900"
+  >
+    Skip to main content
+  </a>
+
+  <header class="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-8 sm:flex-row sm:items-center sm:justify-between">
+
+    <a
+      href="#home"
+      class="text-2xl font-bold text-brand dark:text-brand-light"
+    >
+      Taran Singh
+    </a>
+
+    <nav aria-label="Main navigation">
       <ul class="flex flex-wrap gap-6 font-medium text-brand dark:text-brand-light">
-        <li><a href="#work" class="hover:underline underline-offset-4">Work</a></li>
-        <li><a href="#about" class="hover:underline underline-offset-4">About</a></li>
-        <li><a href="#contact" class="hover:underline underline-offset-4">Contact</a></li>
+        <li>
+          <a href="#work" class="underline-offset-4 hover:underline">
+            Work
+          </a>
+        </li>
+
+        <li>
+          <a href="#about" class="underline-offset-4 hover:underline">
+            About
+          </a>
+        </li>
+
+        <li>
+          <a href="#contact" class="underline-offset-4 hover:underline">
+            Contact
+          </a>
+        </li>
       </ul>
     </nav>
-</header>
 
-  <main class="mx-auto max-w-5xl px-6">
+  </header>
+
+  <main id="main-content" tabindex="-1" class="mx-auto max-w-5xl px-6">
+
     <section id="home" class="py-20 sm:py-32">
+
       <h1 class="text-4xl font-bold leading-tight tracking-tight text-brand sm:text-6xl dark:text-brand-light">
         Hi, I'm Taran.
       </h1>
 
       <p class="mt-6 max-w-2xl text-xl leading-relaxed text-slate-600 dark:text-slate-300">
-          I am a UX design student at Wilfrid Laurier University,
-          interested in creating clear and useful digital experiences.
+        I am a UX design student at Wilfrid Laurier University,
+        interested in creating clear and useful digital experiences.
       </p>
 
-      <a href="#work" class="mt-8 inline-block font-semibold text-brand underline-offset-4 hover:underline dark:text-brand-light">
-    View my work &rarr;
-  </a>
-</section>
+      <a
+        href="#work"
+        class="mt-8 inline-block font-semibold text-brand underline-offset-4 hover:underline dark:text-brand-light"
+      >
+        View my work &rarr;
+      </a>
 
-<section id="about">
-  <h2>About me</h2>
-</section>
+    </section>
 
-<section id="contact">
-  <h2>Contact</h2>
-</section>
+    <section id="work" class="border-t border-slate-200 py-16 dark:border-slate-800">
+
+      <h2 class="text-3xl font-bold">
+        Selected work
+      </h2>
+
+      <p class="mt-4 text-lg text-slate-600 dark:text-slate-300">
+        Explore two websites I created for my UX220 coursework.
+      </p>
+
+      <div class="mt-8 grid gap-8 md:grid-cols-2">
+
+        <article class="flex flex-col rounded-xl border border-teal-100 bg-teal-50 p-8 dark:border-slate-800 dark:bg-slate-900">
+
+          <p class="text-sm font-bold text-brand dark:text-brand-light">
+            UX220 · Assignment 1
+          </p>
+
+          <h3 class="mt-3 text-2xl font-bold">
+            My five-year vision
+          </h3>
+
+          <p class="mt-4 leading-relaxed text-slate-600 dark:text-slate-300">
+            A website exploring my goals for career, wellbeing,
+            travel and personal growth in the five years after
+            graduation.
+          </p>
+
+          <div class="mt-auto pt-6">
+            <a
+              href="https://tarans728.github.io/UX220Assignment1/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block rounded-lg bg-brand px-5 py-3 font-semibold text-white hover:bg-teal-800 dark:bg-brand-light dark:text-slate-950 dark:hover:bg-teal-200"
+            >
+              View Assignment 1 &nearr;
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </div>
+
+        </article>
+
+        <article class="flex flex-col rounded-xl border border-teal-100 bg-teal-50 p-8 dark:border-slate-800 dark:bg-slate-900">
+
+          <p class="text-sm font-bold text-brand dark:text-brand-light">
+            UX220 · Assignment 2
+          </p>
+
+          <h3 class="mt-3 text-2xl font-bold">
+            Learning through experience
+          </h3>
+
+          <p class="mt-4 leading-relaxed text-slate-600 dark:text-slate-300">
+            Reflections on working at Apple, studying UX design,
+            maintaining a gym routine, troubleshooting technology
+            and learning to drive.
+          </p>
+
+          <div class="mt-auto pt-6">
+            <a
+              href="https://tarans728.github.io/UX220Assignment2/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block rounded-lg bg-brand px-5 py-3 font-semibold text-white hover:bg-teal-800 dark:bg-brand-light dark:text-slate-950 dark:hover:bg-teal-200"
+            >
+              View Assignment 2 &nearr;
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <section id="about" class="border-t border-slate-200 py-16 dark:border-slate-800">
+      <h2 class="text-3xl font-bold">
+        About me
+      </h2>
+    </section>
+
+    <section id="contact" class="border-t border-slate-200 py-16 dark:border-slate-800">
+      <h2 class="text-3xl font-bold">
+        Contact
+      </h2>
+    </section>
+
   </main>
 
-  <footer>
+  <footer class="mx-auto max-w-5xl px-6 py-8 text-sm text-slate-600 dark:text-slate-300">
     <p>&copy; 2026 Taran Singh</p>
   </footer>
+
 </body>
 </html>
