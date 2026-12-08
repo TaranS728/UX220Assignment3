@@ -4,9 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Taran Singh | UX Portfolio</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+      <style type="text/tailwindcss">
+        @theme {
+          --font-sans: Arial, Helvetica, sans-serif;
+          --color-brand: teal;
+          --color-brand-light: aquamarine;
+        }
+    </style>
 </head>
 
-<body>
+<body class="min-h-screen bg-white font-sans text-slate-900 dark:bg-slate-950 dark:text-slate-100">
     <header>
     <a href="#home">Taran Singh</a>
 
@@ -21,7 +31,9 @@
 
   <main>
     <section id="home">
-      <h1>Hi, I'm Taran.</h1>
+      <h1 class="text-4xl font-bold text-brand dark:text-brand-light">
+        Hi, I'm Taran.
+      </h1>
       <p>I am a UX design student at Wilfrid Laurier University.</p>
     </section>
     <section id="work">
